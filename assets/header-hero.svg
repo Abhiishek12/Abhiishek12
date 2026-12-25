@@ -259,20 +259,26 @@
 
       <!-- Floating Status / Tech Pills -->
       <g transform="translate(0, 126)">
-        <g class="chip-float-1">
-          <rect x="0" y="0" width="194" height="30" rx="15" fill="#0f172a" fill-opacity="0.88" stroke="#34d399" stroke-opacity="0.6" stroke-width="1.2" />
-          <circle class="pulse-dot" cx="17" cy="15" r="4" fill="#34d399" />
-          <text class="mono" x="29" y="19" font-size="11.5" font-weight="600" fill="#a7f3d0">OPEN TO INTERNSHIPS</text>
+        <g transform="translate(0, 0)">
+          <g class="chip-float-1">
+            <rect x="0" y="0" width="194" height="30" rx="15" fill="#0f172a" fill-opacity="0.88" stroke="#34d399" stroke-opacity="0.6" stroke-width="1.2" />
+            <circle class="pulse-dot" cx="17" cy="15" r="4" fill="#34d399" />
+            <text class="mono" x="29" y="19" font-size="11.5" font-weight="600" fill="#a7f3d0">OPEN TO INTERNSHIPS</text>
+          </g>
         </g>
 
-        <g class="chip-float-2" transform="translate(208, 0)">
-          <rect x="0" y="0" width="154" height="30" rx="15" fill="#0f172a" fill-opacity="0.88" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.2" />
-          <text class="mono" x="18" y="19" font-size="11.5" font-weight="600" fill="#bae6fd">CLOUD &amp; DEVOPS</text>
+        <g transform="translate(208, 0)">
+          <g class="chip-float-2">
+            <rect x="0" y="0" width="154" height="30" rx="15" fill="#0f172a" fill-opacity="0.88" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.2" />
+            <text class="mono" x="18" y="19" font-size="11.5" font-weight="600" fill="#bae6fd">CLOUD &amp; DEVOPS</text>
+          </g>
         </g>
 
-        <g class="chip-float-3" transform="translate(376, 0)">
-          <rect x="0" y="0" width="142" height="30" rx="15" fill="#0f172a" fill-opacity="0.88" stroke="#a78bfa" stroke-opacity="0.55" stroke-width="1.2" />
-          <text class="mono" x="18" y="19" font-size="11.5" font-weight="600" fill="#ddd6fe">FULL-STACK AI</text>
+        <g transform="translate(376, 0)">
+          <g class="chip-float-3">
+            <rect x="0" y="0" width="142" height="30" rx="15" fill="#0f172a" fill-opacity="0.88" stroke="#a78bfa" stroke-opacity="0.55" stroke-width="1.2" />
+            <text class="mono" x="18" y="19" font-size="11.5" font-weight="600" fill="#ddd6fe">FULL-STACK AI</text>
+          </g>
         </g>
       </g>
     </g>
