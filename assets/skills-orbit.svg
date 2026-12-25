@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="Animated DevOps and Full-Stack CI/CD Architecture Pipeline">
+  <defs>
+    <linearGradient id="pipeBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070c18" />
+      <stop offset="100%" stop-color="#0d1425" />
+    </linearGradient>
+    <linearGradient id="c1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#818cf8" />
+    </linearGradient>
+    <linearGradient id="c2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <linearGradient id="c3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c084fc" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <filter id="pGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .mono { font-family: 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .flow { stroke-dasharray: 8 10; animation: fl 1.2s linear infinite; }
+    @keyframes fl { to { stroke-dashoffset: -18; } }
+    .nodePulse1 { transform-origin: 162px 132px; animation: np 3s ease-in-out infinite; }
+    .nodePulse2 { transform-origin: 454px 132px; animation: np 3s ease-in-out 0.7s infinite; }
+    .nodePulse3 { transform-origin: 746px 132px; animation: np 3s ease-in-out 1.4s infinite; }
+    .nodePulse4 { transform-origin: 1038px 132px; animation: np 3s ease-in-out 2.1s infinite; }
+    @keyframes np { 0%, 100% { stroke-opacity: 0.45; } 50% { stroke-opacity: 1; } }
+    .dot1 { animation: dp 2.2s ease-in-out infinite; }
+    .dot2 { animation: dp 2.2s ease-in-out 0.5s infinite; }
+    .dot3 { animation: dp 2.2s ease-in-out 1.0s infinite; }
+    .dot4 { animation: dp 2.2s ease-in-out 1.5s infinite; }
+    @keyframes dp { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+  </style>
+
+  <rect x="2" y="2" width="1196" height="246" rx="18" fill="url(#pipeBg)" stroke="#1e293b" stroke-width="1.8" />
+
+  <!-- Top Header -->
+  <text class="mono" x="34" y="36" font-size="12" font-weight="700" fill="#38bdf8" letter-spacing="1.6">END-TO-END ENGINEERING PIPELINE</text>
+  <text class="mono" x="1166" y="36" text-anchor="end" font-size="11" fill="#34d399" letter-spacing="1">● ALL SYSTEMS OPERATIONAL</text>
+  <line x1="34" y1="50" x2="1166" y2="50" stroke="#1e293b" stroke-width="1.2" />
+
+  <!-- Connecting Animated Conduits -->
+  <path id="link1" d="M 276 132 C 304 132, 312 132, 340 132" fill="none" stroke="url(#c1)" stroke-width="2.6" class="flow" />
+  <path id="link2" d="M 568 132 C 596 132, 604 132, 632 132" fill="none" stroke="url(#c2)" stroke-width="2.6" class="flow" />
+  <path id="link3" d="M 860 132 C 888 132, 896 132, 924 132" fill="none" stroke="url(#c3)" stroke-width="2.6" class="flow" />
+
+  <!-- Animated Glowing Data Packets -->
+  <circle r="4.5" fill="#67e8f9" filter="url(#pGlow)">
+    <animateMotion dur="1.4s" repeatCount="indefinite" path="M 276 132 L 340 132" />
+  </circle>
+  <circle r="4.5" fill="#c084fc" filter="url(#pGlow)">
+    <animateMotion dur="1.4s" begin="0.45s" repeatCount="indefinite" path="M 568 132 L 632 132" />
+  </circle>
+  <circle r="4.5" fill="#34d399" filter="url(#pGlow)">
+    <animateMotion dur="1.4s" begin="0.9s" repeatCount="indefinite" path="M 860 132 L 924 132" />
+  </circle>
+
+  <!-- Stage 1: CODE -->
+  <g>
+    <rect class="nodePulse1" x="48" y="72" width="228" height="128" rx="14" fill="#0f172a" stroke="#22d3ee" stroke-width="1.6" />
+    <rect x="48" y="72" width="228" height="4" rx="2" fill="#22d3ee" />
+    <circle class="dot1" cx="256" cy="96" r="4" fill="#22d3ee" />
+    <text class="mono" x="68" y="99" font-size="11" font-weight="700" fill="#67e8f9" letter-spacing="1.2">01 // LANGUAGES</text>
+    <text class="sans" x="68" y="126" font-size="16" font-weight="700" fill="#f8fafc">Core Engineering</text>
+    <text class="mono" x="68" y="152" font-size="12" fill="#94a3b8">C++ • Python • Java</text>
+    <text class="mono" x="68" y="172" font-size="12" fill="#94a3b8">JavaScript • Bash • SQL</text>
+  </g>
+
+  <!-- Stage 2: BUILD -->
+  <g>
+    <rect class="nodePulse2" x="340" y="72" width="228" height="128" rx="14" fill="#0f172a" stroke="#818cf8" stroke-width="1.6" />
+    <rect x="340" y="72" width="228" height="4" rx="2" fill="#818cf8" />
+    <circle class="dot2" cx="548" cy="96" r="4" fill="#818cf8" />
+    <text class="mono" x="360" y="99" font-size="11" font-weight="700" fill="#a5b4fc" letter-spacing="1.2">02 // FULL-STACK</text>
+    <text class="sans" x="360" y="126" font-size="16" font-weight="700" fill="#f8fafc">Web &amp; APIs</text>
+    <text class="mono" x="360" y="152" font-size="12" fill="#94a3b8">React.js • Node • Express</text>
+    <text class="mono" x="360" y="172" font-size="12" fill="#94a3b8">FastAPI • Tailwind • JWT</text>
+  </g>
+
+  <!-- Stage 3: CONTAIN & DATA -->
+  <g>
+    <rect class="nodePulse3" x="632" y="72" width="228" height="128" rx="14" fill="#0f172a" stroke="#c084fc" stroke-width="1.6" />
+    <rect x="632" y="72" width="228" height="4" rx="2" fill="#c084fc" />
+    <circle class="dot3" cx="840" cy="96" r="4" fill="#c084fc" />
+    <text class="mono" x="652" y="99" font-size="11" font-weight="700" fill="#d8b4fe" letter-spacing="1.2">03 // INFRA &amp; DATA</text>
+    <text class="sans" x="652" y="126" font-size="16" font-weight="700" fill="#f8fafc">Containers &amp; DBs</text>
+    <text class="mono" x="652" y="152" font-size="12" fill="#94a3b8">Docker • Kubernetes</text>
+    <text class="mono" x="652" y="172" font-size="12" fill="#94a3b8">PostgreSQL • Redis • Nginx</text>
+  </g>
+
+  <!-- Stage 4: DEPLOY -->
+  <g>
+    <rect class="nodePulse4" x="924" y="72" width="228" height="128" rx="14" fill="#0f172a" stroke="#34d399" stroke-width="1.6" />
+    <rect x="924" y="72" width="228" height="4" rx="2" fill="#34d399" />
+    <circle class="dot4" cx="1132" cy="96" r="4" fill="#34d399" />
+    <text class="mono" x="944" y="99" font-size="11" font-weight="700" fill="#6ee7b7" letter-spacing="1.2">04 // CLOUD &amp; CI/CD</text>
+    <text class="sans" x="944" y="126" font-size="16" font-weight="700" fill="#f8fafc">Automated Ship</text>
+    <text class="mono" x="944" y="152" font-size="12" fill="#94a3b8">AWS (EC2, VPC, S3, IAM)</text>
+    <text class="mono" x="944" y="172" font-size="12" fill="#94a3b8">GitHub Actions • Jenkins</text>
+  </g>
+
+  <!-- Bottom animated feedback loop line -->
+  <path d="M 1038 200 L 1038 224 L 162 224 L 162 200" fill="none" stroke="#38bdf8" stroke-width="1.2" stroke-dasharray="6 8" opacity="0.45">
+    <animate attributeName="stroke-dashoffset" values="0;28" dur="1.8s" repeatCount="indefinite" />
+  </path>
+  <rect x="520" y="213" width="160" height="22" rx="11" fill="#0b1224" stroke="#38bdf8" stroke-opacity="0.4" />
+  <text class="mono" x="600" y="228" text-anchor="middle" font-size="10" fill="#7dd3fc" letter-spacing="1">CONTINUOUS FEEDBACK</text>
+</svg>

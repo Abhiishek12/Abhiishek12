@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 282" width="1200" height="282" role="img" aria-label="Featured Projects: CloudPulse, LuminaBooks and Nova AI">
+  <defs>
+    <linearGradient id="projBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <filter id="glowP" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <clipPath id="c1clip"><rect x="16" y="16" width="374" height="250" rx="16" /></clipPath>
+    <clipPath id="c2clip"><rect x="413" y="16" width="374" height="250" rx="16" /></clipPath>
+    <clipPath id="c3clip"><rect x="810" y="16" width="374" height="250" rx="16" /></clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .ekg { stroke-dasharray: 260; animation: ekgDraw 2.6s linear infinite; }
+    @keyframes ekgDraw {
+      0% { stroke-dashoffset: 260; }
+      70% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: -260; }
+    }
+    .shim1 { animation: sh 5.2s ease-in-out infinite; }
+    .shim2 { animation: sh 5.2s ease-in-out 1.7s infinite; }
+    .shim3 { animation: sh 5.2s ease-in-out 3.4s infinite; }
+    @keyframes sh {
+      0% { transform: translateX(-420px); }
+      45%, 100% { transform: translateX(480px); }
+    }
+    .dotLive { animation: dl 1.6s ease-in-out infinite; }
+    @keyframes dl { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    .wave1 { transform-box: fill-box; animation: wv 0.8s ease-in-out infinite alternate; transform-origin: center bottom; }
+    .wave2 { transform-box: fill-box; animation: wv 1.1s ease-in-out 0.15s infinite alternate; transform-origin: center bottom; }
+    .wave3 { transform-box: fill-box; animation: wv 0.65s ease-in-out 0.3s infinite alternate; transform-origin: center bottom; }
+    .wave4 { transform-box: fill-box; animation: wv 0.95s ease-in-out 0.45s infinite alternate; transform-origin: center bottom; }
+    .wave5 { transform-box: fill-box; animation: wv 0.75s ease-in-out 0.2s infinite alternate; transform-origin: center bottom; }
+    @keyframes wv { 0% { transform: scaleY(0.28); } 100% { transform: scaleY(1); } }
+    .pageFloat1 { animation: pf 2.4s ease-in-out infinite alternate; }
+    .pageFloat2 { animation: pf 2.4s ease-in-out 0.6s infinite alternate; }
+    @keyframes pf { 0% { transform: translateY(0); } 100% { transform: translateY(-4px); } }
+  </style>
+
+  <!-- CARD 1: CloudPulse -->
+  <g clip-path="url(#c1clip)">
+    <rect x="16" y="16" width="374" height="250" rx="16" fill="url(#projBg)" />
+    <rect x="16" y="16" width="374" height="5" fill="#22d3ee" />
+    <rect class="shim1" x="16" y="16" width="140" height="250" fill="url(#shimmer)" />
+
+    <circle class="dotLive" cx="44" cy="48" r="4.5" fill="#34d399" filter="url(#glowP)" />
+    <text class="mono" x="58" y="52" font-size="11" font-weight="700" fill="#6ee7b7" letter-spacing="1.2">DEVOPS • AWS • BLUE-GREEN</text>
+
+    <text class="sans" x="38" y="88" font-size="23" font-weight="800" fill="#f8fafc">CloudPulse</text>
+    <text class="sans" x="38" y="114" font-size="13" fill="#94a3b8">Multi-container telemetry &amp; service</text>
+    <text class="sans" x="38" y="132" font-size="13" fill="#94a3b8">registry with zero-downtime CI/CD.</text>
+
+    <!-- Animated EKG Heartbeat Wave -->
+    <rect x="38" y="148" width="330" height="44" rx="10" fill="#070c18" stroke="#1e293b" />
+    <path class="ekg" d="M 52 172 L 105 172 L 122 156 L 138 186 L 154 152 L 170 172 L 222 172 L 238 158 L 252 182 L 266 172 L 352 172" fill="none" stroke="#22d3ee" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" filter="url(#glowP)" />
+
+    <!-- Pills -->
+    <rect x="38" y="210" width="62" height="24" rx="6" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.5" />
+    <text class="mono" x="69" y="226" text-anchor="middle" font-size="10.5" fill="#bae6fd">AWS</text>
+    <rect x="108" y="210" width="70" height="24" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5" />
+    <text class="mono" x="143" y="226" text-anchor="middle" font-size="10.5" fill="#bae6fd">Docker</text>
+    <rect x="186" y="210" width="78" height="24" rx="6" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.5" />
+    <text class="mono" x="225" y="226" text-anchor="middle" font-size="10.5" fill="#c7d2fe">FastAPI</text>
+    <rect x="272" y="210" width="68" height="24" rx="6" fill="#0f172a" stroke="#34d399" stroke-opacity="0.5" />
+    <text class="mono" x="306" y="226" text-anchor="middle" font-size="10.5" fill="#a7f3d0">Nginx</text>
+  </g>
+  <rect x="16" y="16" width="374" height="250" rx="16" fill="none" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="1.5" />
+
+  <!-- CARD 2: LuminaBooks -->
+  <g clip-path="url(#c2clip)">
+    <rect x="413" y="16" width="374" height="250" rx="16" fill="url(#projBg)" />
+    <rect x="413" y="16" width="374" height="5" fill="#818cf8" />
+    <rect class="shim2" x="413" y="16" width="140" height="250" fill="url(#shimmer)" />
+
+    <circle class="dotLive" cx="441" cy="48" r="4.5" fill="#818cf8" filter="url(#glowP)" />
+    <text class="mono" x="455" y="52" font-size="11" font-weight="700" fill="#c7d2fe" letter-spacing="1.2">FULL-STACK • JWT • EREADER</text>
+
+    <text class="sans" x="435" y="88" font-size="23" font-weight="800" fill="#f8fafc">LuminaBooks</text>
+    <text class="sans" x="435" y="114" font-size="13" fill="#94a3b8">Digital bookstore, author studio &amp;</text>
+    <text class="sans" x="435" y="132" font-size="13" fill="#94a3b8">distraction-free 4-theme eReader.</text>
+
+    <!-- Animated Books/Reading Progress Visual -->
+    <rect x="435" y="148" width="330" height="44" rx="10" fill="#070c18" stroke="#1e293b" />
+    <g class="pageFloat1" transform="translate(460, 158)">
+      <rect x="0" y="0" width="22" height="24" rx="3" fill="#1e293b" stroke="#818cf8" stroke-width="1.4" />
+      <line x1="5" y1="7" x2="17" y2="7" stroke="#c7d2fe" stroke-width="1.5" />
+      <line x1="5" y1="12" x2="17" y2="12" stroke="#818cf8" stroke-width="1.5" />
+      <line x1="5" y1="17" x2="13" y2="17" stroke="#6366f1" stroke-width="1.5" />
+    </g>
+    <g class="pageFloat2" transform="translate(494, 158)">
+      <text class="mono" x="0" y="10" font-size="10" fill="#a5b4fc">READING STREAK • AUTOSAVE</text>
+      <rect x="0" y="16" width="236" height="6" rx="3" fill="#1e293b" />
+      <rect x="0" y="16" width="160" height="6" rx="3" fill="#818cf8">
+        <animate attributeName="width" values="40;210;140;230;40" dur="5.5s" repeatCount="indefinite" />
+      </rect>
+    </g>
+
+    <!-- Pills -->
+    <rect x="435" y="210" width="76" height="24" rx="6" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.5" />
+    <text class="mono" x="473" y="226" text-anchor="middle" font-size="10.5" fill="#c7d2fe">React 18</text>
+    <rect x="519" y="210" width="74" height="24" rx="6" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.5" />
+    <text class="mono" x="556" y="226" text-anchor="middle" font-size="10.5" fill="#bae6fd">Node.js</text>
+    <rect x="601" y="210" width="76" height="24" rx="6" fill="#0f172a" stroke="#a78bfa" stroke-opacity="0.5" />
+    <text class="mono" x="639" y="226" text-anchor="middle" font-size="10.5" fill="#ddd6fe">Express</text>
+    <rect x="685" y="210" width="56" height="24" rx="6" fill="#0f172a" stroke="#fbbf24" stroke-opacity="0.5" />
+    <text class="mono" x="713" y="226" text-anchor="middle" font-size="10.5" fill="#fde68a">JWT</text>
+  </g>
+  <rect x="413" y="16" width="374" height="250" rx="16" fill="none" stroke="#818cf8" stroke-opacity="0.35" stroke-width="1.5" />
+
+  <!-- CARD 3: Nova AI -->
+  <g clip-path="url(#c3clip)">
+    <rect x="810" y="16" width="374" height="250" rx="16" fill="url(#projBg)" />
+    <rect x="810" y="16" width="374" height="5" fill="#c084fc" />
+    <rect class="shim3" x="810" y="16" width="140" height="250" fill="url(#shimmer)" />
+
+    <circle class="dotLive" cx="838" cy="48" r="4.5" fill="#f472b6" filter="url(#glowP)" />
+    <text class="mono" x="852" y="52" font-size="11" font-weight="700" fill="#f5d0fe" letter-spacing="1.2">VOICE AI • SPEECH • SMART</text>
+
+    <text class="sans" x="832" y="88" font-size="23" font-weight="800" fill="#f8fafc">Nova AI</text>
+    <text class="sans" x="832" y="114" font-size="13" fill="#94a3b8">Hands-free voice &amp; action web assistant</text>
+    <text class="sans" x="832" y="132" font-size="13" fill="#94a3b8">with live Q&amp;A, weather &amp; media.</text>
+
+    <!-- Animated Audio Equalizer Waveform -->
+    <rect x="832" y="148" width="330" height="44" rx="10" fill="#070c18" stroke="#1e293b" />
+    <g transform="translate(888, 155)">
+      <rect class="wave1" x="0" y="2" width="6" height="28" rx="3" fill="#c084fc" />
+      <rect class="wave3" x="14" y="2" width="6" height="28" rx="3" fill="#f472b6" />
+      <rect class="wave2" x="28" y="2" width="6" height="28" rx="3" fill="#22d3ee" />
+      <rect class="wave4" x="42" y="2" width="6" height="28" rx="3" fill="#818cf8" />
+      <rect class="wave5" x="56" y="2" width="6" height="28" rx="3" fill="#c084fc" />
+      <rect class="wave1" x="70" y="2" width="6" height="28" rx="3" fill="#34d399" />
+      <rect class="wave2" x="84" y="2" width="6" height="28" rx="3" fill="#f472b6" />
+      <rect class="wave4" x="98" y="2" width="6" height="28" rx="3" fill="#22d3ee" />
+      <rect class="wave3" x="112" y="2" width="6" height="28" rx="3" fill="#a78bfa" />
+      <rect class="wave5" x="126" y="2" width="6" height="28" rx="3" fill="#c084fc" />
+      <rect class="wave1" x="140" y="2" width="6" height="28" rx="3" fill="#67e8f9" />
+      <rect class="wave2" x="154" y="2" width="6" height="28" rx="3" fill="#f472b6" />
+      <rect class="wave4" x="168" y="2" width="6" height="28" rx="3" fill="#818cf8" />
+      <rect class="wave3" x="182" y="2" width="6" height="28" rx="3" fill="#34d399" />
+      <rect class="wave5" x="196" y="2" width="6" height="28" rx="3" fill="#c084fc" />
+      <rect class="wave1" x="210" y="2" width="6" height="28" rx="3" fill="#22d3ee" />
+    </g>
+
+    <!-- Pills -->
+    <rect x="832" y="210" width="90" height="24" rx="6" fill="#0f172a" stroke="#c084fc" stroke-opacity="0.5" />
+    <text class="mono" x="877" y="226" text-anchor="middle" font-size="10.5" fill="#e9d5ff">Web Speech</text>
+    <rect x="930" y="210" width="68" height="24" rx="6" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.5" />
+    <text class="mono" x="964" y="226" text-anchor="middle" font-size="10.5" fill="#bae6fd">Node.js</text>
+    <rect x="1006" y="210" width="76" height="24" rx="6" fill="#0f172a" stroke="#f472b6" stroke-opacity="0.5" />
+    <text class="mono" x="1044" y="226" text-anchor="middle" font-size="10.5" fill="#fbcfe8">REST API</text>
+  </g>
+  <rect x="810" y="16" width="374" height="250" rx="16" fill="none" stroke="#c084fc" stroke-opacity="0.35" stroke-width="1.5" />
+</svg>
