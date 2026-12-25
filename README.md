@@ -118,10 +118,6 @@
   <img src="https://streak-stats.demolab.com/?user=Abhiishek12&hide_border=true&background=0B1120&stroke=1E293B&ring=22D3EE&fire=34D399&currStreakLabel=38BDF8&currStreakNum=F8FAFC&sideNums=F8FAFC&sideLabels=94A3B8&dates=64748B" alt="GitHub Streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Abhiishek12&bg_color=0b1120&color=38bdf8&line=818cf8&point=34d399&area=true&area_color=22d3ee&hide_border=true&radius=12" width="100%" alt="GitHub Contribution Activity Graph" />
-</p>
-
 <!-- ═══════════════ ANIMATED CONTRIBUTION SNAKE ═══════════════ -->
 <h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Snake.png" width="24" alt="snake" /> &nbsp;Contribution Snake</h2>
 
